@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miklat App - Privacy Policy</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 20px; color: #333; }
+        h1 { color: #1a73e8; }
+        .english-version { direction: ltr; text-align: left; margin-top: 50px; border-top: 1px solid #ccc; pt: 20px; }
+    </style>
+</head>
+<body>
+    <h1>מדיניות פרטיות - Miklat</h1>
+    <p>אפליקציית Miklat נועדה להציל חיים. אנחנו לא אוספים מידע אישי, לא דורשים הרשמה ולא עוקבים אחריכם.</p>
+    <ul>
+        <li><strong>מיקום:</strong> השימוש במיקום נעשה בזמן אמת בלבד כדי למצוא את המקלט הקרוב. המיקום אינו נשמר בשרתים שלנו.</li>
+        <li><strong>דיווחים:</strong> מידע שנוסף על ידי משתמשים (מקלטים חדשים) הוא ציבורי לטובת הקהילה.</li>
+    </ul>
+
+    <div class="english-version">
+        <h1>Privacy Policy - Miklat</h1>
+        <p>Last Updated: March 2026</p>
+        <p>Miklat is built to save lives. We prioritize your privacy by not collecting personal identities or tracking history.</p>
+        <p><strong>Location:</strong> Used only to calculate the distance to the nearest shelter. <strong>No Registration Required.</strong></p>
+    </div>
+</body>
+</html>
